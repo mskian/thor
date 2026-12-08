@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ThorName — Poster studio</title>
+    <meta name="description" content="Create cinematic Thor-inspired posters locally in your browser - Avengers Doomsday inspired artwork generator.">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <meta property="og:image" content="https://mskian.github.io/thor/og-image.png" />
+    <meta property="og:image:secure_url" content="https://mskian.github.io/thor/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Thor - Avengers Doomsday inspired artwork generator" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://mskian.github.io/thor/og-image.png" />
+    <meta name="twitter:image:alt" content="Thor - Avengers Doomsday inspired artwork generator" />
+    <meta name="theme-color" content="#090e18">
+    <meta name="referrer" content="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  </head>
+  <body>
+    <main class="mx-auto max-w-6xl px-4 py-6 sm:px-8 sm:py-10">
+      <header class="mast">
+        <div>
+          <p class="eyebrow">FAN ART</p>
+          <h1>THOR<span>NAME</span></h1>
+          <p class="muted text-sm">Your name. Your thunder.</p>
+        </div>
+        <span class="local"><svg class="icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V6l8-4 8 4z"/><path d="m9 12 2 2 4-4"/></svg> Local studio</span>
+      </header>
+      <div class="workspace">
+        <section class="panel controls" aria-label="Poster controls">
+          <div class="section-head">
+            <svg class="icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
+            <h2>Customize</h2>
+          </div>
+          <div>
+            <label for="name">Your name <span id="name-count" class="muted counter"></span></label>
+            <input id="name" maxlength="240" value="THOR" autocomplete="off" spellcheck="false" required aria-describedby="name-error">
+            <p id="name-error" class="error" aria-live="polite"></p>
+          </div>
+          <div class="type-controls">
+            <div>
+              <label for="name-size">Name size <span class="counter" id="name-size-value">15%</span></label>
+              <input type="range" id="name-size" min="5" max="22" step="1" value="15">
+            </div>
+            <div>
+              <label for="name-weight">Name weight</label>
+              <select id="name-weight">
+                <option value="300">300 · Light</option>
+                <option value="400">400 · Regular</option>
+                <option value="500">500 · Medium</option>
+                <option value="600">600 · Semibold</option>
+                <option value="700" selected>700 · Bold</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="name-opacity">Header opacity <span class="counter" id="name-opacity-value">100%</span></label>
+            <input type="range" id="name-opacity" min="0" max="100" step="1" value="100">
+          </div>
+          <div>
+            <label for="subtitle">Subtitle <span id="subtitle-count" class="muted counter"></span></label>
+            <input id="subtitle" maxlength="96" value="GOD OF THUNDER" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="type-controls">
+            <div>
+              <label for="subtitle-size">Subtitle size <span class="counter" id="subtitle-size-value">7%</span></label>
+              <input type="range" id="subtitle-size" min="2" max="12" step="1" value="7">
+            </div>
+            <div>
+              <label for="subtitle-weight">Subtitle weight</label>
+              <select id="subtitle-weight">
+                <option value="300">300 · Light</option>
+                <option value="400">400 · Regular</option>
+                <option value="500">500 · Medium</option>
+                <option value="600">600 · Semibold</option>
+                <option value="700" selected>700 · Bold</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="subtitle-opacity">Subtitle opacity <span class="counter" id="subtitle-opacity-value">100%</span></label>
+            <input type="range" id="subtitle-opacity" min="0" max="100" step="1" value="100">
+          </div>
+          <div>
+            <label for="format">Social format</label>
+            <select id="format">
+              <optgroup label="Social media">
+                <option value="portrait">Instagram portrait · 1080 × 1350</option>
+                <option value="square">Square · 1080 × 1080</option>
+                <option value="story">Story / Reel · 1080 × 1920</option>
+                <option value="landscape">Landscape · 1920 × 1080</option>
+                <option value="social">Social link · 1200 × 630</option>
+              </optgroup>
+              <optgroup label="Mobile wallpapers">
+                <option value="wall2400">1080 × 2400 · Wallpaper</option>
+                <option value="wall2796">1290 × 2796 · Wallpaper</option>
+                <option value="wall1920">1080 × 1920 · Wallpaper</option>
+                <option value="wall2340">1080 × 2340 · Wallpaper</option>
+                <option value="wall3120">1440 × 3120 · Wallpaper</option>
+              </optgroup>
+            </select>
+          </div>
+          <div>
+            <label for="theme">Atmosphere</label>
+            <select id="theme">
+              <option value="thunder">God of Thunder</option>
+              <option value="steel">Uru steel</option>
+              <option value="asgard">Asgardian gold</option>
+              <option value="storm">Storm of Asgard</option>
+              <option value="bifrost">Bifrost energy</option>
+              <option value="ragnarok">Ragnarok fire</option>
+              <option value="jotunheim">Jotunheim frost</option>
+              <option value="lightning">Golden lightning</option>
+              <option value="eclipse">Dark eclipse</option>
+              <option value="cosmic">Cosmic thunder</option>
+            </select>
+          </div>
+          <div>
+            <label for="font">Artwork typeface</label>
+            <select id="font">
+              <option>Geist Mono</option>
+              <option>Fira Code</option>
+              <option>Poppins</option>
+              <option>Roboto</option>
+              <option>Roboto Condensed</option>
+              <option>Anek Tamil</option>
+              <option>Anek Telugu</option>
+              <option>Anek Malayalam</option>
+              <option>Anek Kannada</option>
+              <option>Anek Bangla</option>
+            </select>
+            <button type="button" id="retry-font" class="secondary" hidden>Retry font</button>
+          </div>
+          <fieldset>
+            <legend>Thor artwork</legend>
+            <div class="art-grid" id="art-options">
+              <button type="button" data-art="kneeling" aria-pressed="true"><span class="thumb kneeling"></span><span>Silent oath</span></button>
+              <button type="button" data-art="portrait" aria-pressed="false"><span class="thumb portrait"></span><span>Thunder fury</span></button>
+              <button type="button" data-art="stormbreaker" aria-pressed="false"><span class="thumb stormbreaker"></span><span>Stormbreaker</span></button>
+            </div>
+          </fieldset>
+          <div class="toggles">
+            <label><input type="checkbox" id="mask" checked> Show artwork</label>
+            <label><input type="checkbox" id="corners" checked> Corner borders</label>
+          </div>
+          <div class="actions">
+            <button id="download" class="primary" disabled><svg class="icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></svg> Export PNG</button>
+            <button id="reset" class="secondary"><svg class="icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 1 9 9 9 9 0 0 1-6.7-3"/><path d="M3 3v9h9"/></svg> Reset</button>
+          </div>
+          <p id="status" role="status" class="muted text-xs" aria-live="polite"></p>
+          <p id="storage-status" class="muted text-xs" role="status"></p>
+        </section>
+        <section class="panel preview" aria-label="Poster preview">
+          <div class="preview-head">
+            <div class="section-head">
+              <svg class="icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg>
+              <h2>Live preview</h2>
+            </div>
+            <span id="dimensions" class="dimension"></span>
+          </div>
+          <div class="stage">
+            <div class="poster-wrap">
+              <canvas id="poster" aria-label="Generated cinematic name artwork">Your browser does not support Canvas.</canvas>
+              <button type="button" id="drag-name" class="drag-handle" aria-label="Move name with arrow keys or drag" hidden></button>
+              <button type="button" id="drag-subtitle" class="drag-handle" aria-label="Move subtitle with arrow keys or drag" hidden></button>
+            </div>
+            <div id="loading" role="status">Loading studio…</div>
+          </div>
+          <div class="position-tools">
+            <span>Drag name or subtitle · Arrow keys to fine-tune</span>
+            <button type="button" id="reset-positions" class="secondary">Reset positions</button>
+          </div>
+          <div class="preview-foot">
+            <span><svg class="icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3m0 8v3a2 2 0 0 1-2 2h-3m-8 0H5a2 2 0 0 1-2-2v-3"/></svg> Full resolution export</span>
+            <span>PNG / sRGB</span>
+          </div>
+        </section>
+      </div>
+      <footer>Unofficial fan project. Not affiliated with Marvel or Disney. Artwork supplied by the user. No uploads or analytics. Fonts loaded from Google Fonts.</footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
